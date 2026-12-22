@@ -1,1 +1,1 @@
-docstringify
+exif-stripper
