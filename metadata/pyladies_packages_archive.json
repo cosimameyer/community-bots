@@ -7,7 +7,7 @@
   "expfactory": "3.19",
   "fairlearn": "0.16.0",
   "flask-talisman": "1.1.0",
-  "gidgethub": "5.4.0",
+  "gidgethub": "6.0.1",
   "ih": "0.6.0",
   "jupyter-positron-server": "0.0.5",
   "kedro": "1.5.0",
